@@ -1,0 +1,1 @@
+# Vinsensius-Rivaldo-Manek-parallel-programming-tasks-UAS
